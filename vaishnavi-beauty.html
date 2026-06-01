@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaishnavi | Luxury Makeup & Hair Artistry · Pune</title>
+<meta name="description" content="Premium Makeup & Hair Styling by Vaishnavi Shende in Satara, Pune. Book bridal, party & editorial looks. Call 9579631347.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ── THEME TOKENS ─────────────────────────────── */
+:root{ --gold:#c9a84c; --gold-l:#e8c97a; --gold-d:#8a6b2a; --rose:#e8b4b8; --rose-d:#c4787e;
+  --ff-d:'Cormorant Garamond',serif; --ff-b:'Outfit',sans-serif; --ease:cubic-bezier(.23,1,.32,1); }
+
+[data-theme="dark"]{
+  --bg:#080604; --bg2:#100d08; --bg3:#181209; --bcard:#130f07;
+  --tx:#f2e8d5; --txm:#9a876a; --txd:#4a3e2a;
+  --bdr:rgba(201,168,76,.14); --glass:rgba(201,168,76,.05);
+  --shad:rgba(0,0,0,.85); --nav:rgba(8,6,4,.93);}
+
+[data-theme="light"]{
+  --bg:#faf6ef; --bg2:#f3ece0; --bg3:#e8dcc8; --bcard:#fff;
+  --tx:#1a1005; --txm:#6b5a3a; --txd:#a08e6a;
+  --bdr:rgba(150,110,40,.22); --glass:rgba(201,168,76,.07);
+  --shad:rgba(0,0,0,.1); --nav:rgba(250,246,239,.96);}
+
+[data-theme="warm"]{
+  --bg:#160c04; --bg2:#201208; --bg3:#2a180a; --bcard:#1c1006;
+  --tx:#fce5c0; --txm:#c4906a; --txd:#7a5530;
+  --bdr:rgba(220,180,100,.18); --glass:rgba(220,180,100,.06);
+  --shad:rgba(0,0,0,.9); --nav:rgba(22,12,4,.95);}
+
+/* ── RESET ───────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff-b);background:var(--bg);color:var(--tx);line-height:1.6;
+  overflow-x:hidden;transition:background .5s,color .5s;cursor:none}
+@media(pointer:coarse){body{cursor:auto}}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+
+/* ── CURSOR ──────────────────────────────────── */
+#cur{position:fixed;width:11px;height:11px;background:var(--gold);border-radius:50%;
+  pointer-events:none;z-index:9999;transform:translate(-50%,-50%);
+  transition:width .15s,height .15s,opacity .2s;mix-blend-mode:difference}
+#cur-r{position:fixed;width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;
+  pointer-events:none;z-index:9998;transform:translate(-50%,-50%);
+  transition:all .1s ease;opacity:.55}
+@media(pointer:coarse){#cur,#cur-r{display:none}}
+
+/* ── PROGRESS BAR ────────────────────────────── */
+#prog{position:fixed;top:0;left:0;height:2px;z-index:10001;
+  background:linear-gradient(90deg,var(--gold),var(--rose));width:0;transition:width .1s}
+
+/* ── NAV ─────────────────────────────────────── */
+nav{position:fixed;top:0;width:100%;z-index:1000;height:68px;padding:0 5%;
+  background:var(--nav);backdrop-filter:blur(22px);border-bottom:1px solid var(--bdr);
+  display:flex;align-items:center;justify-content:space-between;transition:all .4s}
+.logo{font-family:var(--ff-d);font-size:1.55rem;letter-spacing:.06em;color:var(--gold);font-style:italic}
+.nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
+.nav-links a{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--txm);
+  transition:color .3s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-3px;left:0;width:0;height:1px;
+  background:var(--gold);transition:width .3s}
+.nav-links a:hover{color:var(--gold)}.nav-links a:hover::after{width:100%}
+.nav-r{display:flex;align-items:center;gap:1rem}
+/* theme */
+.tbar{display:flex;gap:5px}
+.tbtn{width:27px;height:27px;border-radius:50%;border:1px solid var(--bdr);cursor:pointer;
+  font-size:12px;display:flex;align-items:center;justify-content:center;
+  background:var(--glass);transition:all .3s}
+.tbtn:hover,.tbtn.on{border-color:var(--gold);background:rgba(201,168,76,.18)}
+.nbtn{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#080604;
+  padding:9px 20px;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;
+  font-weight:600;border-radius:2px;transition:all .3s;border:none;cursor:pointer;white-space:nowrap}
+.nbtn:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(201,168,76,.35)}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.ham span{display:block;width:22px;height:1px;background:var(--gold);transition:all .3s}
+/* mobile menu */
+.mmenu{display:none;position:fixed;top:68px;left:0;right:0;z-index:999;
+  background:var(--nav);backdrop-filter:blur(22px);border-bottom:1px solid var(--bdr);
+  padding:1.5rem 5%;flex-direction:column;gap:1.2rem}
+.mmenu.on{display:flex}
+.mmenu a{font-size:.88rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--txm);padding:.4rem 0;border-bottom:1px solid var(--bdr);transition:color .3s}
+.mmenu a:hover{color:var(--gold)}
+
+/* ── BUTTONS ─────────────────────────────────── */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 30px;
+  font-size:.77rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;
+  border-radius:2px;transition:all .35s var(--ease);border:none;cursor:pointer;font-family:var(--ff-b)}
+.btn-g{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#080604}
+.btn-g:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(201,168,76,.38)}
+.btn-o{border:1px solid var(--bdr);color:var(--tx);background:var(--glass);backdrop-filter:blur(10px)}
+.btn-o:hover{border-color:var(--gold);color:var(--gold);background:rgba(201,168,76,.09)}
+
+/* ── HERO ────────────────────────────────────── */
+#hero{position:relative;min-height:100vh;display:flex;align-items:center;
+  justify-content:center;overflow:hidden;padding-top:68px}
+#hcanvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.hbg{position:absolute;inset:0;z-index:1;
+  background:radial-gradient(ellipse at 60% 35%,rgba(201,168,76,.09) 0%,transparent 65%),
+             radial-gradient(ellipse at 20% 75%,rgba(232,180,184,.06) 0%,transparent 55%)}
+.hcont{position:relative;z-index:2;text-align:center;padding:0 5%;max-width:860px}
+.hey{font-size:.7rem;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);
+  margin-bottom:1.6rem;opacity:0;animation:fup 1s .3s forwards}
+.htitle{font-family:var(--ff-d);font-size:clamp(3.2rem,9vw,7.5rem);font-weight:300;
+  line-height:.92;letter-spacing:-.02em;margin-bottom:1.6rem;opacity:0;animation:fup 1s .5s forwards}
+.htitle em{font-style:italic;color:var(--gold);display:block;font-size:1.12em}
+.hsub{font-size:.97rem;color:var(--txm);max-width:460px;margin:0 auto 2.8rem;
+  font-weight:300;letter-spacing:.02em;opacity:0;animation:fup 1s .7s forwards}
+.hacts{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;
+  opacity:0;animation:fup 1s .9s forwards}
+/* scroll hint */
+.scroll-h{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);
+  z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;
+  opacity:0;animation:fin 1s 1.6s forwards}
+.scroll-line{width:1px;height:46px;
+  background:linear-gradient(to bottom,var(--gold),transparent);animation:sp 2s infinite}
+.scroll-txt{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--txd)}
+
+/* ── MARQUEE ─────────────────────────────────── */
+.mq{padding:16px 0;border-top:1px solid var(--bdr);border-bottom:1px solid var(--bdr);
+  overflow:hidden;background:var(--bg2)}
+.mq-track{display:flex;animation:mqroll 28s linear infinite;white-space:nowrap}
+.mq-item{font-family:var(--ff-d);font-style:italic;font-size:1.08rem;
+  color:var(--txm);padding:0 2.5rem;display:flex;align-items:center;gap:.9rem}
+.mq-dot{width:4px;height:4px;background:var(--gold);border-radius:50%;display:inline-block;flex-shrink:0}
+
+/* ── SECTION BASE ────────────────────────────── */
+section{padding:110px 5%}
+.slabel{font-size:.68rem;letter-spacing:.36em;text-transform:uppercase;color:var(--gold);
+  margin-bottom:1rem;display:flex;align-items:center;gap:.9rem}
+.slabel::before{content:'';width:28px;height:1px;background:var(--gold)}
+.stitle{font-family:var(--ff-d);font-size:clamp(2rem,5vw,3.8rem);
+  font-weight:300;line-height:1.08;letter-spacing:-.02em;margin-bottom:1.4rem}
+.stitle em{font-style:italic;color:var(--gold)}
+
+/* ── REVEAL ─────────────────────────────────── */
+.rv{opacity:0;transform:translateY(28px);
+  transition:opacity .85s var(--ease),transform .85s var(--ease)}
+.rv.in{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.22s}.d3{transition-delay:.34s}
+
+/* ── ABOUT ───────────────────────────────────── */
+#about{background:var(--bg)}
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:5rem;
+  align-items:center;max-width:1180px;margin:0 auto}
+/* 3D frame */
+.aframe{position:relative;transform-style:preserve-3d}
+.aframe-inner{border:1px solid var(--bdr);padding:10px;background:var(--bg2);
+  position:relative;transition:transform .35s var(--ease)}
+.aframe-inner::before{content:'';position:absolute;top:-8px;left:-8px;right:8px;bottom:8px;
+  border:1px solid rgba(201,168,76,.18);z-index:-1}
+.aphoto{width:100%;aspect-ratio:3/4;
+  background:linear-gradient(155deg,var(--bg3) 0%,var(--bg2) 40%,var(--bg3) 100%);
+  display:flex;align-items:center;justify-content:center;overflow:hidden}
+.aphoto-inner{text-align:center}
+.aphoto-glyph{font-family:var(--ff-d);font-size:7rem;color:var(--gold);
+  opacity:.25;font-style:italic;line-height:1;display:block}
+.aphoto-tag{font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;
+  color:var(--txd);margin-top:.5rem}
+.astats{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-top:1.4rem}
+.astat{background:var(--bcard);border:1px solid var(--bdr);padding:1.1rem;text-align:center}
+.astat-n{font-family:var(--ff-d);font-size:2.4rem;color:var(--gold);font-weight:300;line-height:1}
+.astat-l{font-size:.7rem;letter-spacing:.1em;color:var(--txm);margin-top:3px;text-transform:uppercase}
+.atext p{color:var(--txm);line-height:1.85;margin-bottom:1rem;font-weight:300;font-size:.94rem}
+.badges{display:flex;flex-wrap:wrap;gap:7px;margin-top:1.4rem}
+.badge{font-size:.67rem;letter-spacing:.1em;text-transform:uppercase;
+  border:1px solid var(--bdr);padding:5px 13px;color:var(--txm);transition:all .3s}
+.badge:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ── SERVICES ────────────────────────────────── */
+#services{background:var(--bg2)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:1.5px;margin-top:3.5rem}
+.scard{background:var(--bcard);padding:2.4rem;border:1px solid var(--bdr);
+  position:relative;overflow:hidden;cursor:pointer;transition:all .35s var(--ease)}
+.scard::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--gold),var(--rose));
+  transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.scard:hover{transform:translateY(-4px);box-shadow:0 20px 55px var(--shad)}
+.scard:hover::after{transform:scaleX(1)}
+.sicon{font-size:2.4rem;margin-bottom:1.4rem;display:block;transition:transform .3s}
+.scard:hover .sicon{transform:scale(1.1)}
+.sname{font-family:var(--ff-d);font-size:1.45rem;font-weight:400;
+  margin-bottom:.65rem;color:var(--tx)}
+.sdesc{font-size:.86rem;color:var(--txm);line-height:1.75;margin-bottom:1.3rem;font-weight:300}
+.sprice{font-size:.77rem;letter-spacing:.1em;color:var(--gold)}
+.sbtn{display:inline-block;margin-top:.9rem;font-size:.7rem;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--gold);border-bottom:1px solid rgba(201,168,76,.3);
+  padding-bottom:2px;transition:all .3s}
+.sbtn:hover{border-color:var(--gold);letter-spacing:.2em}
+
+/* ── GALLERY ─────────────────────────────────── */
+#gallery{background:var(--bg)}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:1.4rem;margin-top:3rem}
+.rcard{position:relative;border:1px solid var(--bdr);background:var(--bg2);
+  overflow:hidden;cursor:pointer;transition:all .35s var(--ease);border-radius:4px}
+.rcard:hover{transform:translateY(-5px);box-shadow:0 24px 60px var(--shad);border-color:rgba(201,168,76,.3)}
+.rthumb{aspect-ratio:9/16;background:linear-gradient(155deg,var(--bg3),var(--bg2));
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  position:relative;overflow:hidden;transition:all .4s}
+/* animated gradient overlay */
+.rthumb::before{content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(201,168,76,.12),rgba(232,180,184,.08),rgba(201,168,76,.05));
+  animation:gbreathe 4s ease infinite alternate}
+.rcard:hover .rthumb::before{opacity:.8}
+.play-ring{width:72px;height:72px;border-radius:50%;border:2px solid rgba(201,168,76,.5);
+  display:flex;align-items:center;justify-content:center;margin-bottom:1.2rem;
+  background:rgba(201,168,76,.1);backdrop-filter:blur(6px);transition:all .3s;z-index:1}
+.rcard:hover .play-ring{border-color:var(--gold);background:rgba(201,168,76,.2);transform:scale(1.1)}
+.play-icon{font-size:1.8rem;margin-left:4px}
+.rthumb-label{font-family:var(--ff-d);font-size:1.1rem;color:var(--gold);font-style:italic;
+  z-index:1;letter-spacing:.05em}
+.rthumb-sub{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--txm);margin-top:.3rem;z-index:1}
+.rbottom{padding:1rem 1.2rem;display:flex;align-items:center;justify-content:space-between;
+  border-top:1px solid var(--bdr)}
+.rig-handle{font-size:.78rem;color:var(--txm);letter-spacing:.04em}
+.ropen-btn{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--gold);border:1px solid rgba(201,168,76,.3);padding:5px 12px;
+  transition:all .3s;border-radius:2px}
+.ropen-btn:hover{background:rgba(201,168,76,.12);border-color:var(--gold)}
+/* sparkles */
+.sparkle{position:absolute;width:3px;height:3px;background:var(--gold);border-radius:50%;
+  opacity:0;animation:sparkle 3s infinite}
+
+/* ── BOOKING ─────────────────────────────────── */
+#booking{background:var(--bg2)}
+.bwrap{display:grid;grid-template-columns:1fr 1.15fr;gap:4rem;
+  max-width:1080px;margin:0 auto}
+.binfo h3{font-family:var(--ff-d);font-size:1.75rem;font-weight:300;margin-bottom:.9rem;line-height:1.2}
+.binfo p{color:var(--txm);font-size:.89rem;font-weight:300;line-height:1.8;margin-bottom:1.4rem}
+.bfeats{list-style:none;display:flex;flex-direction:column;gap:.7rem}
+.bfeats li{display:flex;align-items:center;gap:9px;font-size:.84rem;color:var(--txm)}
+.bfeats li::before{content:'✦';color:var(--gold);font-size:.58rem;flex-shrink:0}
+.bform{background:var(--bcard);border:1px solid var(--bdr);padding:2.4rem}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.fg{margin-bottom:1.1rem}
+.fg label{display:block;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--txm);margin-bottom:.45rem}
+.fg input,.fg select,.fg textarea{
+  width:100%;background:var(--bg);border:1px solid var(--bdr);color:var(--tx);
+  padding:11px 15px;font-family:var(--ff-b);font-size:.88rem;
+  transition:border-color .3s;outline:none;border-radius:2px;-webkit-appearance:none}
+.fg input:focus,.fg select:focus,.fg textarea:focus{
+  border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,168,76,.07)}
+.fg select option{background:var(--bg)}
+.fg textarea{resize:vertical;min-height:80px}
+.tslots{display:flex;flex-wrap:wrap;gap:7px;margin-top:.4rem}
+.tslot{padding:6px 13px;border:1px solid var(--bdr);font-size:.76rem;
+  cursor:pointer;transition:all .2s;color:var(--txm);background:var(--bg);border-radius:2px;
+  font-family:var(--ff-b)}
+.tslot:hover{border-color:var(--gold);color:var(--gold)}
+.tslot.sel{background:var(--gold);color:#080604;border-color:var(--gold);font-weight:600}
+.tslot.taken{opacity:.3;cursor:not-allowed;text-decoration:line-through}
+#bsuccess{display:none;text-align:center;padding:2.8rem;
+  background:var(--bcard);border:1px solid var(--bdr)}
+.suc-icon{font-size:2.8rem;margin-bottom:.9rem}
+.suc-title{font-family:var(--ff-d);font-size:2rem;color:var(--gold);margin-bottom:.4rem}
+
+/* ── TESTIMONIALS ────────────────────────────── */
+#testimonials{background:var(--bg)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+  gap:1.4rem;margin-top:3rem}
+.tc{background:var(--bcard);border:1px solid var(--bdr);padding:1.9rem;
+  position:relative;transition:all .35s var(--ease)}
+.tc:hover{border-color:rgba(201,168,76,.3);transform:translateY(-3px)}
+.tc::before{content:'"';font-family:var(--ff-d);font-size:5rem;color:var(--gold);
+  opacity:.13;position:absolute;top:-6px;left:14px;line-height:1}
+.stars{color:var(--gold);font-size:.74rem;letter-spacing:2px;margin-bottom:.9rem}
+.ttext{font-family:var(--ff-d);font-size:1rem;font-style:italic;
+  color:var(--txm);line-height:1.75;margin-bottom:1.4rem;font-weight:300}
+.tauth{display:flex;align-items:center;gap:11px}
+.tav{width:40px;height:40px;border-radius:50%;
+  background:linear-gradient(135deg,var(--gold-d),var(--rose-d));
+  display:flex;align-items:center;justify-content:center;
+  font-size:.95rem;color:#fff;font-weight:600;flex-shrink:0}
+.taname{font-size:.84rem;font-weight:500}
+.tatag{font-size:.7rem;color:var(--txd);letter-spacing:.04em}
+
+/* ── CONTACT ─────────────────────────────────── */
+#contact{background:var(--bg2)}
+.cgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;
+  max-width:1080px;margin:0 auto}
+.cacts{display:flex;flex-direction:column;gap:.9rem;margin-top:2rem}
+.cact{display:flex;align-items:center;gap:1.1rem;padding:1.1rem 1.4rem;
+  border:1px solid var(--bdr);background:var(--bcard);
+  transition:all .35s var(--ease);cursor:pointer;text-decoration:none;color:var(--tx)}
+.cact:hover{border-color:var(--gold);transform:translateX(5px);box-shadow:-4px 0 0 var(--gold)}
+.cico{font-size:1.45rem;width:38px;text-align:center;flex-shrink:0}
+.clbl{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txd)}
+.cval{font-size:.88rem;margin-top:2px}
+/* map replacement */
+.mapbox{background:var(--bcard);border:1px solid var(--bdr);padding:2rem;
+  display:flex;flex-direction:column;gap:1.4rem}
+.map-visual{
+  background:linear-gradient(135deg,var(--bg3),var(--bg2));
+  border:1px solid var(--bdr);padding:2rem;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;min-height:220px;gap:1rem;position:relative;overflow:hidden}
+.map-visual::before{content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at 50% 50%,rgba(201,168,76,.07),transparent 70%)}
+.map-pin{font-size:3rem;animation:float 3s ease-in-out infinite;z-index:1}
+.map-name{font-family:var(--ff-d);font-size:1.4rem;color:var(--gold);font-style:italic;z-index:1}
+.map-addr{font-size:.82rem;color:var(--txm);z-index:1}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.hbox{background:var(--bg);border:1px solid var(--bdr);padding:1.1rem}
+.hbox-l{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:.45rem}
+.hbox-v{font-size:.83rem;color:var(--txm);line-height:1.6}
+
+/* ── AI CHAT ─────────────────────────────────── */
+#aichat{position:fixed;bottom:96px;right:22px;z-index:900;
+  width:348px;max-width:calc(100vw - 36px);
+  background:var(--bcard);border:1px solid var(--bdr);
+  box-shadow:0 28px 80px var(--shad);
+  display:none;flex-direction:column;max-height:500px;border-radius:4px;overflow:hidden}
+#aichat.on{display:flex;animation:fup .4s var(--ease)}
+.ch-head{padding:.9rem 1.1rem;background:var(--bg2);border-bottom:1px solid var(--bdr);
+  display:flex;align-items:center;justify-content:space-between}
+.ch-hi{display:flex;align-items:center;gap:9px}
+.ch-av{width:34px;height:34px;border-radius:50%;
+  background:linear-gradient(135deg,var(--gold),var(--rose-d));
+  display:flex;align-items:center;justify-content:center;font-size:.95rem;flex-shrink:0}
+.ch-nm{font-size:.86rem;font-weight:500}
+.ch-st{font-size:.68rem;color:#4caf50;display:flex;align-items:center;gap:4px}
+.ch-st::before{content:'';width:5px;height:5px;background:#4caf50;border-radius:50%;animation:pulse 2s infinite}
+.ch-x{background:none;border:none;color:var(--txm);cursor:pointer;font-size:1.1rem;padding:4px}
+.ch-msgs{flex:1;overflow-y:auto;padding:.9rem;display:flex;flex-direction:column;gap:.65rem}
+.ch-msgs::-webkit-scrollbar{width:3px}
+.ch-msgs::-webkit-scrollbar-thumb{background:var(--bdr);border-radius:2px}
+.msg{max-width:84%;animation:fup .3s ease}
+.msg.bot{align-self:flex-start}.msg.usr{align-self:flex-end}
+.mbub{padding:9px 13px;border-radius:3px;font-size:.83rem;line-height:1.5}
+.msg.bot .mbub{background:var(--bg2);border:1px solid var(--bdr);color:var(--tx)}
+.msg.usr .mbub{background:var(--gold);color:#080604}
+.mtime{font-size:.62rem;color:var(--txd);margin-top:3px;padding:0 3px}
+.msg.usr .mtime{text-align:right}
+.ch-qr{display:flex;flex-wrap:wrap;gap:5px;padding:0 .9rem .65rem}
+.qr{font-size:.7rem;padding:5px 11px;border:1px solid var(--bdr);
+  border-radius:18px;cursor:pointer;color:var(--txm);background:none;
+  transition:all .2s;font-family:var(--ff-b)}
+.qr:hover{border-color:var(--gold);color:var(--gold)}
+.ch-inp{display:flex;padding:.65rem;gap:7px;border-top:1px solid var(--bdr);background:var(--bg2)}
+.cinput{flex:1;background:var(--bg);border:1px solid var(--bdr);color:var(--tx);
+  padding:8px 13px;font-family:var(--ff-b);font-size:.83rem;outline:none;
+  border-radius:2px;transition:border-color .2s}
+.cinput:focus{border-color:var(--gold)}
+.csend{background:var(--gold);border:none;color:#080604;width:36px;height:36px;
+  border-radius:2px;cursor:pointer;font-size:.95rem;transition:all .2s;flex-shrink:0}
+.csend:hover{background:var(--gold-l);transform:scale(1.05)}
+
+/* ── FABS ────────────────────────────────────── */
+.fabs{position:fixed;bottom:22px;right:22px;z-index:800;
+  display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.fabrow{display:flex;align-items:center;gap:9px}
+.fablbl{font-size:.67rem;letter-spacing:.07em;background:var(--bcard);
+  padding:3px 9px;border:1px solid var(--bdr);color:var(--txm);white-space:nowrap;
+  border-radius:2px;opacity:0;transform:translateX(8px);transition:all .2s;pointer-events:none}
+.fabrow:hover .fablbl{opacity:1;transform:translateX(0)}
+.fab{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;
+  justify-content:center;font-size:1.35rem;cursor:pointer;border:none;
+  box-shadow:0 8px 22px var(--shad);transition:all .35s var(--ease);color:#fff;flex-shrink:0}
+.fab:hover{transform:scale(1.1) translateY(-2px)}
+.fab-wa{background:#25D366}
+.fab-call{background:linear-gradient(135deg,var(--gold),var(--gold-d))}
+.fab-ai{background:linear-gradient(135deg,#5c2d82,#9b59b6);
+  width:58px;height:58px;font-size:1.45rem;box-shadow:0 8px 30px rgba(92,45,130,.5)}
+
+/* ── ADMIN ───────────────────────────────────── */
+#admin{display:none;position:fixed;inset:0;z-index:10000;
+  background:var(--bg);overflow-y:auto;animation:fin .3s ease}
+.adh{padding:1.4rem 2.5rem;background:var(--bg2);border-bottom:1px solid var(--bdr);
+  display:flex;align-items:center;justify-content:space-between}
+.adh h2{font-family:var(--ff-d);font-size:1.45rem;color:var(--gold)}
+.adc{padding:2.5rem}
+.adstats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-bottom:2rem}
+.adstat{background:var(--bcard);border:1px solid var(--bdr);padding:1.4rem}
+.adstat-n{font-family:var(--ff-d);font-size:2.4rem;color:var(--gold);font-weight:300}
+.adstat-l{font-size:.72rem;color:var(--txm);letter-spacing:.1em;margin-top:3px}
+.atable{width:100%;border-collapse:collapse}
+.atable th,.atable td{padding:.9rem;text-align:left;border-bottom:1px solid var(--bdr);font-size:.83rem}
+.atable th{font-size:.67rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.atable tr:hover td{background:var(--glass)}
+.sbadge{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;
+  padding:3px 9px;border-radius:18px}
+.sc{background:rgba(76,175,80,.14);color:#4caf50;border:1px solid rgba(76,175,80,.28)}
+.sp{background:rgba(255,193,7,.14);color:#ffc107;border:1px solid rgba(255,193,7,.28)}
+
+/* ── FOOTER ──────────────────────────────────── */
+footer{background:var(--bg);border-top:1px solid var(--bdr);padding:4rem 5% 2rem}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2.8rem;margin-bottom:2.8rem}
+.fbrand .logo{font-size:1.75rem;margin-bottom:.9rem;display:block}
+.fbrand p{font-size:.83rem;color:var(--txm);line-height:1.7;font-weight:300;
+  max-width:270px;margin-bottom:1.4rem}
+.fsoc{display:flex;gap:9px}
+.fsocbtn{width:34px;height:34px;border:1px solid var(--bdr);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--txm);font-size:.88rem;transition:all .3s;border-radius:2px}
+.fsocbtn:hover{border-color:var(--gold);color:var(--gold);background:rgba(201,168,76,.1)}
+.fcol h4{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:1.1rem}
+.fcol ul{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+.fcol ul li a{font-size:.83rem;color:var(--txm);transition:color .2s}
+.fcol ul li a:hover{color:var(--gold)}
+.fbot{border-top:1px solid var(--bdr);padding-top:1.4rem;
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:.73rem;color:var(--txd)}
+
+/* ── KEYFRAMES ───────────────────────────────── */
+@keyframes fup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fin{from{opacity:0}to{opacity:1}}
+@keyframes mqroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes sp{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.3)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes gbreathe{from{opacity:.6}to{opacity:1}}
+@keyframes sparkle{0%,100%{opacity:0;transform:scale(0)}50%{opacity:.8;transform:scale(1)}}
+
+/* ── RESPONSIVE ──────────────────────────────── */
+@media(max-width:1024px){.fgrid{grid-template-columns:1fr 1fr}.ag{gap:3rem}}
+@media(max-width:768px){
+  .nav-links,.nbtn{display:none}.ham{display:flex}
+  section{padding:80px 5%}
+  .ag,.bwrap,.cgrid{grid-template-columns:1fr;gap:2.5rem}
+  .frow{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr 1fr;gap:1.8rem}
+  .adstats{grid-template-columns:1fr 1fr}
+  .fbot{flex-direction:column;gap:.4rem;text-align:center}
+  .ggrid{grid-template-columns:1fr 1fr}
+  body{cursor:auto}#cur,#cur-r{display:none}
+}
+@media(max-width:480px){.htitle{font-size:2.9rem}.fgrid{grid-template-columns:1fr}.ggrid{grid-template-columns:1fr}.adstats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div id="prog"></div>
+<div id="cur"></div><div id="cur-r"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="logo">Vaishnavi</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-r">
+    <div class="tbar">
+      <button class="tbtn on" data-t="dark" title="Dark">🌙</button>
+      <button class="tbtn" data-t="light" title="Light">☀️</button>
+      <button class="tbtn" data-t="warm" title="Warm">🕯️</button>
+    </div>
+    <button class="nbtn" onclick="scrollTo({top:document.getElementById('booking').offsetTop-68,behavior:'smooth'})">Book Now</button>
+    <button class="ham" id="ham"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mmenu" id="mmenu">
+  <a href="#about"        onclick="cmm()">About</a>
+  <a href="#services"     onclick="cmm()">Services</a>
+  <a href="#gallery"      onclick="cmm()">Gallery</a>
+  <a href="#testimonials" onclick="cmm()">Reviews</a>
+  <a href="#contact"      onclick="cmm()">Contact</a>
+  <a href="#booking"      onclick="cmm()">Book Appointment</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <canvas id="hcanvas"></canvas>
+  <div class="hbg"></div>
+  <div class="hcont">
+    <p class="hey">✦ Premium Makeup & Hair Artistry · Satara, Pune</p>
+    <h1 class="htitle">The Art of<br><em>Transformation</em></h1>
+    <p class="hsub">Where luxury meets craftsmanship. Elevating beauty through precision, passion, and artistry for life's most extraordinary moments.</p>
+    <div class="hacts">
+      <button class="btn btn-g" onclick="scrollTo({top:document.getElementById('booking').offsetTop-68,behavior:'smooth'})">✦ Book Your Session</button>
+      <button class="btn btn-o" onclick="scrollTo({top:document.getElementById('gallery').offsetTop-68,behavior:'smooth'})">View Portfolio →</button>
+    </div>
+  </div>
+  <div class="scroll-h">
+    <span class="scroll-txt">Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq">
+  <div class="mq-track" id="mqt">
+    <span class="mq-item">Bridal Makeup <span class="mq-dot"></span></span>
+    <span class="mq-item">Hair Architecture <span class="mq-dot"></span></span>
+    <span class="mq-item">Party Looks <span class="mq-dot"></span></span>
+    <span class="mq-item">Editorial <span class="mq-dot"></span></span>
+    <span class="mq-item">Mehndi Makeup <span class="mq-dot"></span></span>
+    <span class="mq-item">Saree Draping <span class="mq-dot"></span></span>
+    <span class="mq-item">HD Airbrush <span class="mq-dot"></span></span>
+    <span class="mq-item">Portfolio Shoots <span class="mq-dot"></span></span>
+    <span class="mq-item">Bridal Makeup <span class="mq-dot"></span></span>
+    <span class="mq-item">Hair Architecture <span class="mq-dot"></span></span>
+    <span class="mq-item">Party Looks <span class="mq-dot"></span></span>
+    <span class="mq-item">Editorial <span class="mq-dot"></span></span>
+    <span class="mq-item">Mehndi Makeup <span class="mq-dot"></span></span>
+    <span class="mq-item">Saree Draping <span class="mq-dot"></span></span>
+    <span class="mq-item">HD Airbrush <span class="mq-dot"></span></span>
+    <span class="mq-item">Portfolio Shoots <span class="mq-dot"></span></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="ag">
+    <div class="rv">
+      <div class="aframe" id="aframe">
+        <div class="aframe-inner">
+          <div class="aphoto">
+            <div class="aphoto-inner">
+              <span class="aphoto-glyph">V</span>
+              <div class="aphoto-tag">Vaishnavi Shende · Artist</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="astats">
+        <div class="astat rv d1"><div class="astat-n">500+</div><div class="astat-l">Brides Transformed</div></div>
+        <div class="astat rv d2"><div class="astat-n">8+</div><div class="astat-l">Years Experience</div></div>
+        <div class="astat rv d3"><div class="astat-n">4.9★</div><div class="astat-l">Client Rating</div></div>
+        <div class="astat rv d1"><div class="astat-n">100%</div><div class="astat-l">Satisfaction</div></div>
+      </div>
+    </div>
+    <div class="atext rv d2">
+      <p class="slabel">Our Story</p>
+      <h2 class="stitle">Crafting Beauty with <em>Intention</em></h2>
+      <p>Vaishnavi Shende is Pune's premier makeup and hair artistry studio, nestled in the heart of Satara. With over 8 years of dedicated craft, Vaishnavi has become the trusted name for brides, celebrities, and discerning clients who demand nothing less than perfection.</p>
+      <p>Every face tells a story. Every look is a collaboration. Whether it's your wedding day, a grand celebration, or a personal milestone — our studio ensures you step out feeling like the most radiant version of yourself.</p>
+      <p>Using only internationally acclaimed products, cutting-edge techniques, and an artist's eye for detail, we create looks that are both timeless and uniquely yours.</p>
+      <div class="badges">
+        <span class="badge">Certified Makeup Artist</span>
+        <span class="badge">Bridal Specialist</span>
+        <span class="badge">HD & Airbrush</span>
+        <span class="badge">Hair Architecture</span>
+        <span class="badge">Saree Draping</span>
+      </div>
+      <br>
+      <a href="https://www.instagram.com/vaishnavi_makeup_hairstylist" target="_blank" class="btn btn-g" style="margin-top:.4rem">📸 Follow on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="background:var(--bg2)">
+  <div style="max-width:1180px;margin:0 auto">
+    <div class="rv">
+      <p class="slabel">What We Offer</p>
+      <h2 class="stitle">Our <em>Signature</em> Services</h2>
+      <p style="color:var(--txm);max-width:500px;font-weight:300;font-size:.93rem">Each service is meticulously tailored to your features, occasion, and vision. No two clients. No two looks. Ever.</p>
+    </div>
+    <div class="sgrid">
+      <div class="scard rv" onclick="scrollTo({top:document.getElementById('booking').offsetTop-68,behavior:'smooth'})">
+        <span class="sicon">👰</span>
+        <h3 class="sname">Bridal Makeup</h3>
+        <p class="sdesc">Your wedding day deserves perfection. Our bridal package includes pre-bridal consultation, flawless HD foundation, long-wear techniques, and a dedicated artist for your entire day. From trial to altar, we're your trusted partner.</p>
+        <p class="sprice">Starting from ₹8,000</p>
+        <span class="sbtn">Book This Service →</span>
+      </div>
+      <div class="scard rv d1" onclick="scrollTo({top:document.getElementById('booking').offsetTop-68,behavior:'smooth'})">
+        <span class="sicon">💫</span>
+        <h3 class="sname">Hair Architecture</h3>
+        <p class="sdesc">From intricate bridal updos to cascading Hollywood waves, our hair artistry transforms your tresses into a masterpiece. Traditional Indian styles, modern western looks, and bespoke hair jewellery styling.</p>
+        <p class="sprice">Starting from ₹3,500</p>
+        <span class="sbtn">Book This Service →</span>
+      </div>
+      <div class="scard rv d2" onclick="scrollTo({top:document.getElementById('booking').offsetTop-68,behavior:'smooth'})">
+        <span class="sicon">✨</span>
+        <h3 class="sname">Party & Event</h3>
+        <p class="sdesc">Arrive at every gathering as the most captivating person in the room. Photography-ready, long-lasting looks — from sangeet nights to corporate galas. Let your presence command attention.</p>
+        <p class="sprice">Starting from ₹2,500</p>
+        <span class="sbtn">Book This Service →</span>
+      </div>
+      <div class="scard rv" onclick="scrollTo({top:document.getElementById('booking').offsetTop-68,behavior:'smooth'})">
+        <span class="sicon">🎨</span>
+        <h3 class="sname">Airbrush Makeup</h3>
+        <p class="sdesc">Experience the future of makeup. Ultra-lightweight, photo-perfect coverage lasting 16+ hours. Ideal for summer weddings, photoshoots, and any occasion demanding flawless, camera-ready skin.</p>
+        <p class="sprice">Starting from ₹5,500</p>
+        <span class="sbtn">Book This Service →</span>
+      </div>
+      <div class="scard rv d1" onclick="scrollTo({top:document.getElementById('booking').offsetTop-68,behavior:'smooth'})">
+        <span class="sicon">🌸</span>
+        <h3 class="sname">Mehndi & Pre-Bridal</h3>
+        <p class="sdesc">Begin your bridal journey with our pre-wedding ritual. Glowing skin, lustrous hair, and a look that perfectly complements your mehndi's intricate beauty. We ensure a cohesive, breathtaking aesthetic.</p>
+        <p class="sprice">Starting from ₹3,000</p>
+        <span class="sbtn">Book This Service →</span>
+      </div>
+      <div class="scard rv d2" onclick="scrollTo({top:document.getElementById('booking').offsetTop-68,behavior:'smooth'})">
+        <span class="sicon">📸</span>
+        <h3 class="sname">Editorial & Portfolio</h3>
+        <p class="sdesc">For models, influencers, and professionals — our editorial makeup brings creative vision to life. We collaborate with photographers and directors to deliver conceptual, high-impact looks that command attention.</p>
+        <p class="sprice">Starting from ₹4,500</p>
+        <span class="sbtn">Book This Service →</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div style="max-width:1180px;margin:0 auto">
+    <div class="rv" style="text-align:center;margin-bottom:3rem">
+      <p class="slabel" style="justify-content:center">Our Work</p>
+      <h2 class="stitle" style="text-align:center">Live <em>Portfolio</em></h2>
+      <p style="color:var(--txm);max-width:440px;font-weight:300;font-size:.93rem;margin:0 auto">Real transformations by Vaishnavi — tap any reel to watch on Instagram.</p>
+    </div>
+    <div class="ggrid" id="ggrid"></div>
+    <div style="text-align:center;margin-top:2.8rem" class="rv">
+      <a href="https://www.instagram.com/vaishnavi_makeup_hairstylist" target="_blank" class="btn btn-o">📸 View Full Instagram Portfolio →</a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" style="background:var(--bg2)">
+  <div style="max-width:1080px;margin:0 auto">
+    <div class="rv" style="text-align:center;margin-bottom:3rem">
+      <p class="slabel" style="justify-content:center">Reserve Your Date</p>
+      <h2 class="stitle" style="text-align:center">Book Your <em>Appointment</em></h2>
+      <p style="color:var(--txm);font-weight:300;max-width:420px;margin:0 auto">Secure your preferred date instantly. Limited slots per day — don't miss yours.</p>
+    </div>
+    <div class="bwrap">
+      <div class="binfo rv">
+        <h3>Why Book with Vaishnavi?</h3>
+        <p>Every appointment is a commitment to your vision. We dedicate full attention, premium products, and years of mastery to make your experience extraordinary.</p>
+        <ul class="bfeats">
+          <li>Instant WhatsApp confirmation</li>
+          <li>Free pre-booking consultation call</li>
+          <li>Advance slot securing for weddings</li>
+          <li>Home visit service (Satara/Pune)</li>
+          <li>Flexible rescheduling policy</li>
+          <li>Premium hygiene standards</li>
+          <li>International brands only</li>
+        </ul>
+        <br>
+        <a href="tel:9579631347" class="btn btn-g">📞 Call for Enquiry</a>
+      </div>
+      <div id="bfc" class="rv d2">
+        <form class="bform" id="bform" onsubmit="submitBook(event)">
+          <h3 style="font-family:var(--ff-d);font-size:1.38rem;margin-bottom:1.4rem;font-weight:300">Schedule Your Session</h3>
+          <div class="frow">
+            <div class="fg"><label>Full Name *</label><input id="bn" placeholder="Your name" required></div>
+            <div class="fg"><label>Phone Number *</label><input id="bp" type="tel" placeholder="10-digit number" required></div>
+          </div>
+          <div class="fg">
+            <label>Service *</label>
+            <select id="bs" required>
+              <option value="">Select a service</option>
+              <option>Bridal Makeup (Full Day)</option>
+              <option>Bridal Makeup (Half Day)</option>
+              <option>Hair Styling Only</option>
+              <option>Hair + Makeup Combo</option>
+              <option>Party/Event Makeup</option>
+              <option>Airbrush Makeup</option>
+              <option>Mehndi/Pre-Bridal</option>
+              <option>Editorial/Portfolio</option>
+              <option>Saree Draping</option>
+            </select>
+          </div>
+          <div class="frow">
+            <div class="fg"><label>Date *</label><input id="bd" type="date" required onchange="refreshSlots()"></div>
+            <div class="fg">
+              <label>Event Type</label>
+              <select id="be">
+                <option>Wedding</option><option>Engagement</option>
+                <option>Party / Celebration</option><option>Photoshoot</option>
+                <option>Festival</option><option>Corporate Event</option><option>Personal</option>
+              </select>
+            </div>
+          </div>
+          <div class="fg">
+            <label>Select Time Slot *</label>
+            <div class="tslots" id="tslots"><span style="color:var(--txd);font-size:.8rem">Please pick a date first</span></div>
+          </div>
+          <div class="fg"><label>Special Requests</label><textarea id="bnotes" placeholder="Requirements, preferences, questions…"></textarea></div>
+          <button type="submit" class="btn btn-g" style="width:100%;justify-content:center">✦ Confirm My Appointment</button>
+          <p style="font-size:.7rem;color:var(--txd);text-align:center;margin-top:.65rem">WhatsApp confirmation within 15 minutes</p>
+        </form>
+      </div>
+      <div id="bsuccess">
+        <div class="suc-icon">✦</div>
+        <h3 class="suc-title">Appointment Confirmed!</h3>
+        <p style="color:var(--txm);font-size:.88rem;margin-top:.4rem" id="sucdet"></p>
+        <p style="color:var(--txm);font-size:.84rem;margin-top:.9rem">Vaishnavi will reach out via WhatsApp to confirm details.</p>
+        <a href="https://wa.me/919579631347" target="_blank" class="btn btn-g" style="margin-top:1.4rem">💬 Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div style="max-width:1180px;margin:0 auto">
+    <div class="rv" style="text-align:center;margin-bottom:3rem">
+      <p class="slabel" style="justify-content:center">Client Stories</p>
+      <h2 class="stitle" style="text-align:center">What They <em>Say</em></h2>
+    </div>
+    <div class="tgrid">
+      <div class="tc rv"><div class="stars">★★★★★</div>
+        <p class="ttext">Vaishnavi made my wedding day absolutely magical. The bridal makeup was flawless — lasted 14 hours through tears, dancing, and Pune's heat. Every relative asked who did my makeup. Cannot recommend her highly enough.</p>
+        <div class="tauth"><div class="tav">P</div><div><div class="taname">Priya Deshmukh</div><div class="tatag">Bridal Client · Pune</div></div></div></div>
+      <div class="tc rv d1"><div class="stars">★★★★★</div>
+        <p class="ttext">The airbrush makeup for my sister's engagement was beyond words. She looked like she stepped out of a magazine. Vaishnavi understood exactly what we wanted and elevated it. The hair styling was equally stunning.</p>
+        <div class="tauth"><div class="tav">S</div><div><div class="taname">Sneha Patil</div><div class="tatag">Engagement Makeup · Satara</div></div></div></div>
+      <div class="tc rv d2"><div class="stars">★★★★★</div>
+        <p class="ttext">I've been to many artists for shoots but Vaishnavi is in a different league. Her editorial work is exceptional — she understands lighting, camera, and mood. My portfolio looks incredible. Highly professional.</p>
+        <div class="tauth"><div class="tav">A</div><div><div class="taname">Aishwarya Kulkarni</div><div class="tatag">Portfolio Shoot · Pune</div></div></div></div>
+      <div class="tc rv"><div class="stars">★★★★★</div>
+        <p class="ttext">Booked for my best friend's bachelorette — group party makeup was gorgeous for everyone. Different looks, all perfectly tailored. Hairstyles were Instagram-worthy. She's our permanent artist now!</p>
+        <div class="tauth"><div class="tav">R</div><div><div class="taname">Riya Shah</div><div class="tatag">Group Booking · Mumbai</div></div></div></div>
+      <div class="tc rv d1"><div class="stars">★★★★★</div>
+        <p class="ttext">The home service was so convenient and professional. Vaishnavi arrived on time with a full studio setup. My mehndi look was breathtaking and she even helped with saree draping. Absolutely phenomenal artist.</p>
+        <div class="tauth"><div class="tav">M</div><div><div class="taname">Meera Joshi</div><div class="tatag">Home Service · Satara</div></div></div></div>
+      <div class="tc rv d2"><div class="stars">★★★★★</div>
+        <p class="ttext">I've followed Vaishnavi on Instagram for years and finally booked — worth every rupee. The attention to skin prep, the product knowledge, and the result was stunning. You feel the passion and expertise instantly.</p>
+        <div class="tauth"><div class="tav">K</div><div><div class="taname">Kavita Nimbalkar</div><div class="tatag">Party Look · Pune</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:var(--bg2)">
+  <div class="cgrid">
+    <div class="rv">
+      <p class="slabel">Get in Touch</p>
+      <h2 class="stitle">Visit Our <em>Studio</em></h2>
+      <p style="color:var(--txm);font-weight:300;font-size:.9rem;max-width:370px;margin-bottom:1.8rem">Located in Satara, Pune. Walk-ins welcome, appointments prioritised.</p>
+      <div class="cacts">
+        <a href="tel:9579631347" class="cact"><span class="cico">📞</span><div><div class="clbl">Call Now</div><div class="cval">+91 95796 31347</div></div></a>
+        <a href="https://wa.me/919579631347?text=Hello%20Vaishnavi!%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="cact"><span class="cico">💬</span><div><div class="clbl">WhatsApp</div><div class="cval">Chat for enquiries & booking</div></div></a>
+        <a href="mailto:vaishnavi.beauty@gmail.com" class="cact"><span class="cico">✉️</span><div><div class="clbl">Email</div><div class="cval">vaishnavi.beauty@gmail.com</div></div></a>
+        <a href="https://www.instagram.com/vaishnavi_makeup_hairstylist" target="_blank" class="cact"><span class="cico">📸</span><div><div class="clbl">Instagram</div><div class="cval">@vaishnavi_makeup_hairstylist</div></div></a>
+        <a href="https://maps.google.com/?q=Satara,Pune,Maharashtra" target="_blank" class="cact"><span class="cico">📍</span><div><div class="clbl">Location</div><div class="cval">Satara, Pune, Maharashtra</div></div></a>
+      </div>
+    </div>
+    <div class="rv d2">
+      <div class="mapbox">
+        <div class="map-visual">
+          <div class="map-pin">📍</div>
+          <div class="map-name">Vaishnavi Studio</div>
+          <div class="map-addr">Satara, Pune, Maharashtra, India</div>
+          <a href="https://maps.google.com/?q=Satara,Pune,Maharashtra" target="_blank" class="btn btn-g" style="margin-top:.5rem;padding:10px 22px">Get Directions</a>
+        </div>
+        <div class="hours-grid">
+          <div class="hbox"><div class="hbox-l">Studio Hours</div><div class="hbox-v">Mon–Sat: 9 AM – 8 PM<br>Sunday: By appointment</div></div>
+          <div class="hbox"><div class="hbox-l">Advance Booking</div><div class="hbox-v">Weddings: 3–6 months<br>Events: 2 weeks ahead</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fgrid">
+    <div class="fbrand">
+      <a href="#hero" class="logo">Vaishnavi</a>
+      <p>Pune's premier luxury makeup & hair artistry studio. Crafting unforgettable transformations for life's most precious moments since 2016.</p>
+      <div class="fsoc">
+        <a href="https://www.instagram.com/vaishnavi_makeup_hairstylist" target="_blank" class="fsocbtn">IG</a>
+        <a href="https://wa.me/919579631347" target="_blank" class="fsocbtn">WA</a>
+        <a href="tel:9579631347" class="fsocbtn">📞</a>
+      </div>
+    </div>
+    <div class="fcol"><h4>Services</h4><ul>
+      <li><a href="#booking">Bridal Makeup</a></li><li><a href="#booking">Hair Styling</a></li>
+      <li><a href="#booking">Airbrush</a></li><li><a href="#booking">Pre-Bridal</a></li>
+      <li><a href="#booking">Party Looks</a></li><li><a href="#booking">Editorial</a></li>
+    </ul></div>
+    <div class="fcol"><h4>Quick Links</h4><ul>
+      <li><a href="#about">About Vaishnavi</a></li><li><a href="#gallery">Portfolio</a></li>
+      <li><a href="#testimonials">Reviews</a></li><li><a href="#booking">Book Now</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="javascript:void(0)" onclick="openAdmin()">Admin Panel</a></li>
+    </ul></div>
+    <div class="fcol"><h4>Contact</h4><ul>
+      <li><a href="tel:9579631347">📞 9579631347</a></li>
+      <li><a href="https://wa.me/919579631347" target="_blank">💬 WhatsApp</a></li>
+      <li><a href="#">📍 Satara, Pune</a></li>
+      <li><a href="mailto:vaishnavi.beauty@gmail.com">✉️ Email</a></li>
+      <li><a href="https://www.instagram.com/vaishnavi_makeup_hairstylist" target="_blank">📸 Instagram</a></li>
+    </ul></div>
+  </div>
+  <div class="fbot">
+    <span>© 2025 Vaishnavi Makeup & Hair Artistry. All rights reserved.</span>
+    <span>Made with ✦ for Beauty & Craft</span>
+  </div>
+</footer>
+
+<!-- FABS -->
+<div class="fabs">
+  <div class="fabrow"><span class="fablbl">AI Assistant</span><button class="fab fab-ai" onclick="toggleChat()">✨</button></div>
+  <div class="fabrow"><span class="fablbl">WhatsApp</span><a href="https://wa.me/919579631347?text=Hello%20Vaishnavi!%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" class="fab fab-wa">💬</a></div>
+  <div class="fabrow"><span class="fablbl">Call Now</span><a href="tel:9579631347" class="fab fab-call">📞</a></div>
+</div>
+
+<!-- AI CHAT -->
+<div id="aichat">
+  <div class="ch-head">
+    <div class="ch-hi">
+      <div class="ch-av">✨</div>
+      <div><div class="ch-nm">Vaishnavi's AI Assistant</div><div class="ch-st">Online & Ready</div></div>
+    </div>
+    <button class="ch-x" onclick="toggleChat()">✕</button>
+  </div>
+  <div class="ch-msgs" id="cmsgs">
+    <div class="msg bot"><div class="mbub">Namaste! 🌸 I'm Vaishnavi's AI assistant. I can help you book appointments, answer service questions, check pricing, and connect you directly. How can I help?</div><div class="mtime">Just now</div></div>
+  </div>
+  <div class="ch-qr" id="cqr">
+    <button class="qr" onclick="sq('Book an appointment')">📅 Book Now</button>
+    <button class="qr" onclick="sq('What services do you offer?')">💄 Services</button>
+    <button class="qr" onclick="sq('What are your prices?')">💰 Pricing</button>
+    <button class="qr" onclick="sq('I need bridal makeup')">👰 Bridal</button>
+    <button class="qr" onclick="sq('Studio location and hours')">📍 Location</button>
+    <button class="qr" onclick="sq('Call me back please')">📞 Call Back</button>
+  </div>
+  <div class="ch-inp">
+    <input class="cinput" id="cinp" placeholder="Type your message…" onkeypress="if(event.key==='Enter')sendMsg()">
+    <button class="csend" onclick="sendMsg()">➤</button>
+  </div>
+</div>
+
+<!-- ADMIN -->
+<div id="admin">
+  <div class="adh">
+    <h2>✦ Vaishnavi Admin Dashboard</h2>
+    <div style="display:flex;gap:1rem;align-items:center">
+      <span style="font-size:.78rem;color:var(--txm)" id="addate"></span>
+      <button class="btn btn-o" onclick="exportCSV()" style="padding:7px 15px;font-size:.72rem">Export CSV</button>
+      <button class="btn btn-g" onclick="closeAdmin()" style="padding:7px 15px;font-size:.72rem">✕ Close</button>
+    </div>
+  </div>
+  <div class="adc">
+    <div class="adstats" id="adstats"></div>
+    <div style="background:var(--bcard);border:1px solid var(--bdr);padding:1.4rem">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.4rem">
+        <h3 style="font-family:var(--ff-d);font-weight:300;font-size:1.25rem">All Bookings</h3>
+        <input id="adfil" placeholder="Search…" oninput="filterAd()" style="background:var(--bg);border:1px solid var(--bdr);color:var(--tx);padding:6px 13px;font-size:.78rem;border-radius:2px;outline:none">
+      </div>
+      <div style="overflow-x:auto">
+        <table class="atable"><thead><tr><th>#</th><th>Name</th><th>Phone</th><th>Service</th><th>Date</th><th>Time</th><th>Event</th><th>Status</th><th>Action</th></tr></thead>
+        <tbody id="adtbody"></tbody></table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ── STATE ─────────────────────────────────── */
+const bks = JSON.parse(localStorage.getItem('vb_bks')||'[]');
+const PASS = 'vaishnavi2024';
+let selSlot = null;
+
+/* ── CURSOR ─────────────────────────────────── */
+const cur=document.getElementById('cur'),curR=document.getElementById('cur-r');
+if(window.matchMedia('(pointer:fine)').matches){
+  document.addEventListener('mousemove',e=>{
+    cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px';
+    setTimeout(()=>{curR.style.left=e.clientX+'px';curR.style.top=e.clientY+'px'},75);
+  });
+  document.querySelectorAll('a,button,.scard,.cact,.rcard').forEach(el=>{
+    el.addEventListener('mouseenter',()=>{cur.style.width='20px';cur.style.height='20px'});
+    el.addEventListener('mouseleave',()=>{cur.style.width='11px';cur.style.height='11px'});
+  });
+}
+
+/* ── PROGRESS ───────────────────────────────── */
+window.addEventListener('scroll',()=>{
+  document.getElementById('prog').style.width=
+    (window.scrollY/(document.body.scrollHeight-window.innerHeight)*100)+'%';
+});
+
+/* ── HERO CANVAS ────────────────────────────── */
+(()=>{
+  const cv=document.getElementById('hcanvas'),cx=cv.getContext('2d');
+  let W,H,P=[];
+  function resize(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight}
+  function init(){P=[];const n=Math.floor(W*H/14000);
+    for(let i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,
+      vx:(Math.random()-.5)*.38,vy:(Math.random()-.5)*.38,
+      r:Math.random()*1.4+.4,op:Math.random()*.38+.1,
+      t:Math.random()>.65?'s':'d'});
+  }
+  function draw(){
+    cx.clearRect(0,0,W,H);
+    const th=document.documentElement.getAttribute('data-theme');
+    const g=th==='light'?'170,130,50':'201,168,76';
+    const ro='232,180,184';
+    P.forEach((p,i)=>{
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0)p.x=W;if(p.x>W)p.x=0;if(p.y<0)p.y=H;if(p.y>H)p.y=0;
+      cx.beginPath();
+      if(p.t==='s'){
+        cx.fillStyle=`rgba(${ro},${p.op})`;
+        cx.fillRect(p.x-p.r,p.y-.25,p.r*2,.5);
+        cx.fillRect(p.x-.25,p.y-p.r,.5,p.r*2);
+      }else{cx.arc(p.x,p.y,p.r,0,Math.PI*2);cx.fillStyle=`rgba(${g},${p.op})`;cx.fill();}
+      for(let j=i+1;j<P.length;j++){
+        const dx=P[j].x-p.x,dy=P[j].y-p.y,d=Math.sqrt(dx*dx+dy*dy);
+        if(d<110){cx.beginPath();cx.strokeStyle=`rgba(${g},${(1-d/110)*.1})`;
+          cx.lineWidth=.4;cx.moveTo(p.x,p.y);cx.lineTo(P[j].x,P[j].y);cx.stroke();}
+      }
+    });
+    requestAnimationFrame(draw);
+  }
+  resize();init();draw();
+  window.addEventListener('resize',()=>{resize();init();});
+})();
+
+/* ── THEME ──────────────────────────────────── */
+document.querySelectorAll('.tbtn').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.documentElement.setAttribute('data-theme',b.dataset.t);
+    document.querySelectorAll('.tbtn').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    localStorage.setItem('vb_th',b.dataset.t);
+  });
+});
+const sth=localStorage.getItem('vb_th');
+if(sth){
+  document.documentElement.setAttribute('data-theme',sth);
+  document.querySelectorAll('.tbtn').forEach(b=>b.classList.toggle('on',b.dataset.t===sth));
+}
+
+/* ── MOBILE MENU ────────────────────────────── */
+document.getElementById('ham').addEventListener('click',()=>document.getElementById('mmenu').classList.toggle('on'));
+function cmm(){document.getElementById('mmenu').classList.remove('on')}
+
+/* ── SCROLL REVEAL ──────────────────────────── */
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(e=>ro.observe(e));
+
+/* ── 3D CARD TILT ───────────────────────────── */
+document.querySelectorAll('.scard').forEach(c=>{
+  c.addEventListener('mousemove',e=>{
+    const r=c.getBoundingClientRect();
+    const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    c.style.transform=`perspective(600px) rotateX(${-y*9}deg) rotateY(${x*9}deg) translateZ(8px) translateY(-4px)`;
+  });
+  c.addEventListener('mouseleave',()=>{c.style.transform='';});
+});
+const af=document.getElementById('aframe');
+if(af){af.addEventListener('mousemove',e=>{
+  const r=af.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+  af.querySelector('.aframe-inner').style.transform=`perspective(700px) rotateX(${-y*7}deg) rotateY(${x*7}deg)`;
+});af.addEventListener('mouseleave',()=>{af.querySelector('.aframe-inner').style.transform=''});}
+
+/* ── GALLERY REELS ──────────────────────────── */
+const reels=[
+  {url:'https://www.instagram.com/reel/DYxU2MBhxob/',label:'Bridal Transformation',sub:'Full Bridal Look'},
+  {url:'https://www.instagram.com/reel/DYhX3zHq4ML/',label:'Hair Architecture',sub:'Bridal Updo'},
+  {url:'https://www.instagram.com/reel/DX1rCJSKG_P/',label:'Party Glam',sub:'Event Makeup'},
+  {url:'https://www.instagram.com/reel/DY85hx4BeM3/',label:'Airbrush Artistry',sub:'HD Makeup'},
+  {url:'https://www.instagram.com/reel/DW_ndHnAZyj/',label:'Mehndi Look',sub:'Pre-Bridal'},
+  {url:'https://www.instagram.com/reel/DSeuOJ4Abh8/',label:'Editorial Shoot',sub:'Portfolio Work'},
+];
+const gg=document.getElementById('ggrid');
+const gradients=[
+  'linear-gradient(155deg,#2a1a0a 0%,#1a0f05 60%,#251808 100%)',
+  'linear-gradient(155deg,#1a0a15 0%,#0d0810 60%,#201020 100%)',
+  'linear-gradient(155deg,#0a1a15 0%,#05100d 60%,#0e2018 100%)',
+  'linear-gradient(155deg,#1a1505 0%,#100e03 60%,#201800 100%)',
+  'linear-gradient(155deg,#1a0510 0%,#100308 60%,#200815 100%)',
+  'linear-gradient(155deg,#050a1a 0%,#030810 60%,#080e20 100%)',
+];
+reels.forEach((r,i)=>{
+  const d=document.createElement('div');d.className='rcard rv'+(i>0?' d'+(i%3+1):'');
+  d.innerHTML=`
+    <div class="rthumb" style="background:${gradients[i]}">
+      <div class="sparkle" style="top:${20+i*13}%;left:${15+i*11}%;animation-delay:${i*.4}s"></div>
+      <div class="sparkle" style="top:${60-i*5}%;left:${70+i*4}%;animation-delay:${i*.7+.5}s"></div>
+      <div class="play-ring"><span class="play-icon">▶</span></div>
+      <div class="rthumb-label">${r.label}</div>
+      <div class="rthumb-sub">${r.sub}</div>
+    </div>
+    <div class="rbottom">
+      <span class="rig-handle">@vaishnavi_makeup_hairstylist</span>
+      <a href="${r.url}" target="_blank" class="ropen-btn">Watch Reel ↗</a>
+    </div>`;
+  d.addEventListener('click',()=>window.open(r.url,'_blank'));
+  gg.appendChild(d);
+});
+setTimeout(()=>document.querySelectorAll('.rcard.rv').forEach(e=>ro.observe(e)),100);
+
+/* ── TIME SLOTS ─────────────────────────────── */
+const SLOTS=['9:00 AM','10:00 AM','11:00 AM','12:00 PM','1:00 PM','2:00 PM','3:00 PM','4:00 PM','5:00 PM','6:00 PM','7:00 PM'];
+document.getElementById('bd').min=new Date().toISOString().split('T')[0];
+function refreshSlots(){
+  const d=document.getElementById('bd').value;if(!d)return;
+  const taken=bks.filter(b=>b.date===d).map(b=>b.time);
+  const c=document.getElementById('tslots');c.innerHTML='';selSlot=null;
+  SLOTS.forEach(s=>{
+    const b=document.createElement('button');b.type='button';
+    const t=taken.includes(s);
+    b.className='tslot'+(t?' taken':'');b.textContent=s;b.disabled=t;
+    if(!t)b.onclick=()=>{document.querySelectorAll('.tslot').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');selSlot=s;};
+    c.appendChild(b);
+  });
+}
+
+/* ── BOOKING SUBMIT ─────────────────────────── */
+function submitBook(e){
+  e.preventDefault();
+  if(!selSlot){alert('Please select a time slot.');return;}
+  const bk={id:Date.now(),
+    name:document.getElementById('bn').value,
+    phone:document.getElementById('bp').value,
+    service:document.getElementById('bs').value,
+    date:document.getElementById('bd').value,
+    time:selSlot,
+    event:document.getElementById('be').value,
+    notes:document.getElementById('bnotes').value,
+    status:'confirmed',created:new Date().toLocaleString()};
+  bks.push(bk);localStorage.setItem('vb_bks',JSON.stringify(bks));
+  document.getElementById('bfc').style.display='none';
+  const sd=document.getElementById('bsuccess');sd.style.display='block';
+  const dt=new Date(bk.date).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
+  document.getElementById('sucdet').textContent=`${bk.name} · ${bk.service} · ${dt} at ${bk.time}`;
+  const wm=encodeURIComponent(`Hi Vaishnavi! I've booked:\nName: ${bk.name}\nService: ${bk.service}\nDate: ${bk.date}\nTime: ${bk.time}\nPhone: ${bk.phone}`);
+  setTimeout(()=>window.open(`https://wa.me/919579631347?text=${wm}`,'_blank'),800);
+}
+
+/* ── AI CHAT ────────────────────────────────── */
+function toggleChat(){document.getElementById('aichat').classList.toggle('on')}
+const BOT={
+  book:"I'd love to help you book! 📅 Scroll to our 'Book Appointment' section, pick your service, date & time — confirmed instantly! Or call 9579631347.",
+  price:"Our pricing:\n• Bridal Makeup: ₹8,000+\n• Hair Styling: ₹3,500+\n• Party Makeup: ₹2,500+\n• Airbrush: ₹5,500+\n• Pre-Bridal: ₹3,000+\nCall 9579631347 for exact quotes!",
+  service:"We offer: 👰 Bridal Makeup, 💫 Hair Styling, ✨ Party Looks, 🎨 Airbrush, 🌸 Pre-Bridal/Mehndi, 📸 Editorial, and Saree Draping. Which interests you?",
+  bridal:"Our bridal package is our specialty 👰 — full-day coverage, pre-bridal consultation, HD/airbrush options, dedicated artist. Starts ₹8,000. Dates fill fast — call 9579631347!",
+  loc:"📍 Satara, Pune, Maharashtra. Studio hours: Mon–Sat 9 AM–8 PM, Sunday by appointment. Home visits available in Satara/Pune!",
+  call:"We'll call you back shortly! 📞 Or dial directly: +91 9579631347. WhatsApp is fastest for same-day replies!",
+  ig:"📸 Follow: @vaishnavi_makeup_hairstylist on Instagram — real transformations, reels, before-afters posted regularly!",
+  def:"Thank you for reaching out! 🌸 For the fastest response, WhatsApp +91 9579631347 or call directly. I can help with bookings, services, pricing, and more!"
+};
+function getBotReply(t){
+  const l=t.toLowerCase();
+  if(/book|appoint|schedul/.test(l))return BOT.book;
+  if(/price|cost|rate|charg|₹|fee/.test(l))return BOT.price;
+  if(/service|offer|do you|what (do|can)/.test(l))return BOT.service;
+  if(/bridal|wedding|bride/.test(l))return BOT.bridal;
+  if(/locat|address|where|direct|map/.test(l))return BOT.loc;
+  if(/call|phone|contact|number|back/.test(l))return BOT.call;
+  if(/insta|ig|social|follow/.test(l))return BOT.ig;
+  return BOT.def;
+}
+function addMsg(txt,tp){
+  const c=document.getElementById('cmsgs'),now=new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
+  const d=document.createElement('div');d.className=`msg ${tp}`;
+  d.innerHTML=`<div class="mbub">${txt.replace(/\n/g,'<br>')}</div><div class="mtime">${now}</div>`;
+  c.appendChild(d);c.scrollTop=c.scrollHeight;
+}
+function sendMsg(){
+  const i=document.getElementById('cinp'),t=i.value.trim();if(!t)return;
+  addMsg(t,'usr');i.value='';document.getElementById('cqr').style.display='none';
+  setTimeout(()=>addMsg(getBotReply(t),'bot'),580);
+}
+function sq(t){addMsg(t,'usr');document.getElementById('cqr').style.display='none';setTimeout(()=>addMsg(getBotReply(t),'bot'),580);}
+
+/* ── ADMIN ──────────────────────────────────── */
+function openAdmin(){
+  const p=prompt('Enter admin password:');
+  if(p===PASS){
+    document.getElementById('admin').style.display='block';
+    document.getElementById('addate').textContent=new Date().toLocaleDateString('en-IN',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+    renderAdmin();
+  }else if(p!==null)alert('Incorrect password.');
+}
+function closeAdmin(){document.getElementById('admin').style.display='none';}
+function renderAdmin(){
+  const td=new Date().toISOString().split('T')[0],mo=new Date().toISOString().slice(0,7);
+  document.getElementById('adstats').innerHTML=`
+    <div class="adstat"><div class="adstat-n">${bks.length}</div><div class="adstat-l">Total Bookings</div></div>
+    <div class="adstat"><div class="adstat-n">${bks.filter(b=>b.date===td).length}</div><div class="adstat-l">Today</div></div>
+    <div class="adstat"><div class="adstat-n">${bks.filter(b=>b.date.startsWith(mo)).length}</div><div class="adstat-l">This Month</div></div>
+    <div class="adstat"><div class="adstat-n">${bks.filter(b=>b.status==='confirmed').length}</div><div class="adstat-l">Confirmed</div></div>`;
+  renderTable(bks);
+}
+function renderTable(data){
+  const tb=document.getElementById('adtbody');
+  if(!data.length){tb.innerHTML='<tr><td colspan="9" style="text-align:center;padding:2.5rem;color:var(--txd)">No bookings yet.</td></tr>';return;}
+  tb.innerHTML=data.map((b,i)=>`<tr>
+    <td style="color:var(--txd)">#${i+1}</td>
+    <td><strong>${b.name}</strong></td>
+    <td><a href="tel:${b.phone}" style="color:var(--gold)">${b.phone}</a></td>
+    <td>${b.service}</td>
+    <td>${new Date(b.date).toLocaleDateString('en-IN')}</td>
+    <td>${b.time}</td><td>${b.event}</td>
+    <td><span class="sbadge sc">${b.status}</span></td>
+    <td><button onclick="delBk(${b.id})" style="background:none;border:1px solid rgba(255,50,50,.3);color:#f44;padding:3px 9px;cursor:pointer;font-size:.68rem;border-radius:2px">Delete</button></td>
+  </tr>`).join('');
+}
+function filterAd(){const q=document.getElementById('adfil').value.toLowerCase();renderTable(bks.filter(b=>b.name.toLowerCase().includes(q)||b.phone.includes(q)||b.service.toLowerCase().includes(q)));}
+function delBk(id){if(!confirm('Delete this booking?'))return;const idx=bks.findIndex(b=>b.id===id);if(idx>-1){bks.splice(idx,1);localStorage.setItem('vb_bks',JSON.stringify(bks));renderAdmin();}}
+function exportCSV(){
+  const h=['Name','Phone','Service','Date','Time','Event','Notes','Status','Created'];
+  const r=bks.map(b=>[b.name,b.phone,b.service,b.date,b.time,b.event,b.notes,b.status,b.created]);
+  const csv=[h,...r].map(row=>row.map(v=>`"${v||''}"`).join(',')).join('\n');
+  const a=document.createElement('a');a.href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv);
+  a.download='vaishnavi-bookings.csv';a.click();
+}
+
+/* ── SMOOTH SCROLL ──────────────────────────── */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+});
+</script>
+</body>
+</html>
